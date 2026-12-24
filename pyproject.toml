@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f23menu"
+version = "0.1.0"
+description = "Local screen translation, OCR and transcription for Wayland"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = [
+  "PySide6-Essentials>=6.9,<6.12",
+  "openvino==2026.4.0", "openvino-genai==2026.4.0.0",
+  "numpy>=2.1,<2.5", "opencv-python-headless>=4.11,<5", "PyYAML>=6,<7",
+  "ctranslate2>=4.6,<5", "sentencepiece>=0.2,<1", "onnxruntime>=1.20,<2",
+]
+
+[project.urls]
+Repository = "https://github.com/EchterAlsFake/f23menu"
+
+[project.scripts]
+f23menu = "f23menu.cli:main"
+
+[tool.setuptools.package-data]
+f23menu = ["*.json"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 98
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

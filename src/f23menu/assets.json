@@ -1,0 +1,90 @@
+{
+  "speech": {
+    "files": {
+      "silero.onnx": {
+        "url": "https://raw.githubusercontent.com/snakers4/silero-vad/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4/src/silero_vad/data/silero_vad.onnx",
+        "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+      },
+      "small/config.json": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/config.json",
+        "sha256": "2d1cf9f56daeb3c1afabb7fbd9df05e9d9e00d4aca728be033097cd9ab8ebf1f"
+      },
+      "small/generation_config.json": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/generation_config.json",
+        "sha256": "bf619a40ae65e028b089124d04b294b0e8aabfbc0f9f8c5b93b584652d15ec5e"
+      },
+      "small/openvino_decoder_model.bin": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_decoder_model.bin",
+        "sha256": "31ce50290e94bf7d59e9011514cc62fc8d24621026a1aba9982c02a8ba217e29"
+      },
+      "small/openvino_decoder_model.xml": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_decoder_model.xml",
+        "sha256": "703dd97dbb9a175990b0498099c2fa15a686f2442d66057266006f8e5fd02c27"
+      },
+      "small/openvino_detokenizer.bin": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_detokenizer.bin",
+        "sha256": "2542d1fe6c4c5d838e7b7c61b24996b94ae0cb54e64ff6dbaab2b9dd5ddd7ca0"
+      },
+      "small/openvino_detokenizer.xml": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_detokenizer.xml",
+        "sha256": "abce72395c3a9d54fba270bae4464e79b13721b051158b04010c0dc187764484"
+      },
+      "small/openvino_encoder_model.bin": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_encoder_model.bin",
+        "sha256": "771c2f08bc68f51d19d0c1e5ce13111ed9828a7e475df98eddb4043dd756f3f2"
+      },
+      "small/openvino_encoder_model.xml": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_encoder_model.xml",
+        "sha256": "6be017fe6d700dbcac71dbc888068afa9dcfaf0aaac17382314f96d87f965a02"
+      },
+      "small/openvino_tokenizer.bin": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_tokenizer.bin",
+        "sha256": "846f3c65f7a71f120fce7aaaf41b342f0767eb13e3c4e7c2a54f1d49b5c38fda"
+      },
+      "small/openvino_tokenizer.xml": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/openvino_tokenizer.xml",
+        "sha256": "7bc0e5c42c380282f065b53d6597860df3ac51c5becc145d48bcef9b6dd4238b"
+      },
+      "small/preprocessor_config.json": {
+        "url": "https://huggingface.co/OpenVINO/whisper-small-fp16-ov/resolve/2410d022171ca8a97343182f88eec8807a324db9/preprocessor_config.json",
+        "sha256": "994838f1fa6462c8b9b3c90edada831f11f3dd8b4664634e18f4694d005c9dbf"
+      }
+    }
+  },
+  "ocr": {
+    "files": {
+      "det.onnx": {
+        "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx/resolve/e6f4fa85f00e168c862bc462aebca69eef9b3d3d/inference.onnx",
+        "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+      },
+      "rec.onnx": {
+        "url": "https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx/resolve/89d3a50e2c27e2e7cceeab0e944c25c807d5db4f/inference.onnx",
+        "sha256": "7888113072263cb471b93f66dd5e2ad70548dc526fa1ace760d0d973dd121498"
+      },
+      "rec.yml": {
+        "url": "https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx/resolve/89d3a50e2c27e2e7cceeab0e944c25c807d5db4f/inference.yml",
+        "sha256": "0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84"
+      }
+    }
+  },
+  "de_en": {
+    "url": "https://argos-net.com/v1/translate-de_en-1_3.argosmodel",
+    "sha256": "becc2b0011f8249fcb89be9ecb75ba0d876b1fab93c28ee6ff0420936897d637",
+    "files": {
+      "de_en/model/config.json": "2a0f8459304832ff6a611f93cde29a58d64f8b7250d4cc916a67c06b535f6ab8",
+      "de_en/model/model.bin": "8035a90049ecfb74c61ee8c84189a848b39f91023084e9eeadfd51d01b978c3f",
+      "de_en/model/shared_vocabulary.json": "41e881d1ac9afab5ccb383d87eb7423808423de35a41cab227a57685f72d3c02",
+      "de_en/sentencepiece.model": "f46578fd7ce855911e1746b1f900900572fecb1c2f55355c091171249804492d"
+    }
+  },
+  "en_de": {
+    "url": "https://argos-net.com/v1/translate-en_de-1_3.argosmodel",
+    "sha256": "6cd847f0c06c9c66013e6b0932e07fd54a6d90894659c02bf6c5247b72fb25b1",
+    "files": {
+      "en_de/model/config.json": "93f2c28a9b8720a6fbe874e1a7c43ab9530042b42a96804330b46b861a0ece86",
+      "en_de/model/model.bin": "c29ca0fe955386c79197d0fce05b9cec0fa68953e41254a27ca654ee0dfb175a",
+      "en_de/model/shared_vocabulary.json": "05f4151e7239323d23b5f327e68872baade2f3e7e7af1780bf3a44c7a77b408b",
+      "en_de/sentencepiece.model": "4938b124d8e488744fd4c58e6f7b665294739f4c6aca15a078689a1afb58ed4e"
+    }
+  }
+}

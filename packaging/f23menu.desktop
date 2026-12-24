@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=f23menu
+GenericName=Local screen and speech tools
+Comment=Translate or copy screen text, dictate and transcribe playback
+Icon=f23menu
+Exec=f23menu toggle
+Terminal=false
+Categories=Utility;Accessibility;
+Keywords=OCR;dictation;captions;translation;
